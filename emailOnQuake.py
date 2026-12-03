@@ -8,13 +8,15 @@
 3. 發送電子郵件通知給 email_list.txt 中的多個收件人
 """
 
-from quake import get_earthquake_data
+from quake import get_earthquake_data, parse_origin_date
 from datetime import date, timedelta
 import os
 import logging
 from pathlib import Path
 from dotenv import load_dotenv
 from emailPublisher import EmailPublisher
+
+logger = logging.getLogger(__name__)
 
 def get_earthquake_info(event):
     """
@@ -46,17 +48,14 @@ def should_notify(val, eq_time, min_magnitude):
     
     Args:
         val (float): 地震規模（芮氏規模）
-        eq_time (str): 地震發生時間（ISO 8601 格式，例如：'2026-01-04 12:00:00'）
+        eq_time (str): 地震發生時間。可為 '2026-09-30T13:00:24+08:00'，或舊格式 '2026-01-04 12:00:00'
         min_magnitude (float): 觸發通知的最小地震規模
     
     Returns:
-        bool: 如果符合通知條件則返回 True，否則返回 False
-        
-    Raises:
-        ValueError: 當時間格式不正確時拋出
+        bool: 如果符合通知條件則返回 True。時間格式不正確時記錄錯誤並返回 False。
     """
     try:
-        date_occured = date.fromisoformat(eq_time.split(' ')[0])
+        date_occured = parse_origin_date(eq_time)
         logger.debug(f"地震規模: {val}, 最小通知規模: {min_magnitude}, 發生時間: {date_occured}")
         
         return (val >= min_magnitude and 
@@ -80,8 +79,6 @@ if __name__ == "__main__":
         level=log_level,
         format='%(asctime)s - %(name)s:%(lineno)d - %(levelname)s - %(message)s'
     )
-    logger = logging.getLogger(__name__)
-    
     # 設定設定檔目錄位置
     current_dir = Path(__file__).parent
     config_dir = current_dir / 'sample'
