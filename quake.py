@@ -16,9 +16,11 @@
 3. 執行本程式
 """
 
+from __future__ import annotations
+
 import re
 import requests
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from dotenv import load_dotenv
 import os
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
@@ -40,6 +42,59 @@ load_dotenv()
 # 從環境變數讀取設定
 quake_url = os.getenv('QUAKE_URL')
 quake_magnitude = float(os.getenv('QUAKE_MAGNITUDE', 4.0))
+
+# Python 3.9/3.10 datetime.fromisoformat accepts only strings that
+# datetime.isoformat() can emit: colon-separated offsets, no "Z", and
+# fractional seconds of exactly 3 or 6 digits. 3.11+ is looser.
+_COMPACT_OFFSET_RE = re.compile(r"([+-])(\d{2})(\d{2})(\d{2})$")
+_COMPACT_HHMM_RE = re.compile(r"([+-])(\d{2})(\d{2})$")
+_COMPACT_HH_RE = re.compile(r"([+-])(\d{2})$")
+_FRACTION_RE = re.compile(r"\.(\d+)")
+
+
+def _normalize_isoformat(text: str) -> str:
+    """Rewrite an origin timestamp into a form Python 3.9/3.10 can parse."""
+    if text.endswith(("Z", "z")):
+        text = text[:-1] + "+00:00"
+    # Compact offsets look like "-05" / "-0500". A date-only value also ends in
+    # "-DD", so only rewrite an offset when a time separator is present.
+    if re.search(r"[Tt ]", text):
+        text = _COMPACT_OFFSET_RE.sub(r"\1\2:\3:\4", text)
+        text = _COMPACT_HHMM_RE.sub(r"\1\2:\3", text)
+        text = _COMPACT_HH_RE.sub(r"\1\2:00", text)
+
+    def pad_fraction(match: re.Match) -> str:
+        # 3.9/3.10 reject 1, 2, 4, and 5 digit fractions. Six digits is always valid.
+        digits = match.group(1)[:6].ljust(6, "0")
+        return "." + digits
+
+    return _FRACTION_RE.sub(pad_fraction, text)
+
+
+def parse_origin_date(eq_time: str) -> date:
+    """將地震 OriginTime 轉成時間戳上寫的日曆日期。
+
+    舊資料是空白分隔、沒有時區的 ``2023-04-23 06:17:26``。中央氣象署現在回傳
+    ``2026-09-30T13:00:24+08:00``。``date.fromisoformat`` 只接受日期，所以整段
+    時間字串會丟出 ``Invalid isoformat string``。
+
+    也接受 ``Z``、小數秒，以及沒有時區的時間。``Z`` 會改成 ``+00:00``，小數秒會補成
+    6 位，沒有冒號的時區偏移會補上冒號。Python 3.9/3.10 的 ``datetime.fromisoformat``
+    不接受原來的寫法（``Z``、不是 3 或 6 位的小數秒、``+0800``）。
+
+    回傳的是時間戳本身的日曆日期，不換算成 UTC。
+    ``2026-10-01T00:30:00+08:00`` 是 10 月 1 日。
+    """
+    if not isinstance(eq_time, str):
+        raise ValueError(f"Invalid isoformat string: {eq_time!r}")
+    text = eq_time.strip()
+    if not text:
+        raise ValueError(f"Invalid isoformat string: {eq_time!r}")
+    try:
+        return datetime.fromisoformat(_normalize_isoformat(text)).date()
+    except ValueError as exc:
+        raise ValueError(f"Invalid isoformat string: {eq_time!r}") from exc
+
 
 def redact_sensitive(text: str | None) -> str:
     """Hide API keys that are embedded in a CWA Authorization query parameter."""
@@ -143,7 +198,7 @@ def process_earthquake_events(data_json: dict) -> None:
             logger.info(msg)
 
             if val >= quake_magnitude:
-                date_occured = date.fromisoformat(eq_time.split(' ')[0])
+                date_occured = parse_origin_date(eq_time)
                 if date_occured in [yesterday, date.today()]:
                     logger.info(f'===> {val} 級地震，Browser顯示地震位置圖...')
                     webbrowser.open(img)  # 顯示地震位置圖

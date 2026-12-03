@@ -9,7 +9,7 @@
 """
 
 from smsViaSMTP import Messenger, SMS
-from quake import get_earthquake_data
+from quake import get_earthquake_data, parse_origin_date
 from datetime import date, timedelta
 from dotenv import load_dotenv
 import os
@@ -48,14 +48,14 @@ def should_notify(val, eq_time, min_magnitude):
     
     Args:
         val (float): 地震規模
-        eq_time (str): 發生時間
+        eq_time (str): 發生時間，例如 '2026-09-30T13:00:24+08:00' 或 '2026-01-04 12:00:00'
         min_magnitude (float): 最小通知規模
     
     Returns:
         bool: 是否需要通知
     """
     try:
-        date_occured = date.fromisoformat(eq_time.split(' ')[0])
+        date_occured = parse_origin_date(eq_time)
         return (val >= min_magnitude and 
                 date_occured in [date.today(), date.today() - timedelta(days=1)])
     except ValueError as e:
