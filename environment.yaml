@@ -7,7 +7,7 @@ dependencies:
   - asttokens=3.0.1=py313hca03da5_0
   - bzip2=1.0.8=h80987f9_6
   - ca-certificates=2026.3.19=hca03da5_0
-  - certifi=2026.4.22=py313hca03da5_0
+  - certifi=2026.10.19=py313hca03da5_0
   - comm=0.2.3=py313hca03da5_0
   - debugpy=1.8.16=py313h50f4ffc_1
   - decorator=5.2.1=pyhd8ed1ab_0
