@@ -5,7 +5,9 @@
 主要功能：
 1. 取得地震資料
 2. 檢查地震規模是否達到設定門檻
-3. 發送電子郵件通知給 email_list.txt 中的多個收件人
+3. 檢查地震發生時間是否在通知範圍內（昨天、今天、明天）
+4. 發送電子郵件通知給 email_list.txt 中的多個收件人
+5. 記錄跳過通知的原因（規模不足或時間不符）
 """
 
 from quake import get_earthquake_data, parse_origin_date
@@ -58,8 +60,15 @@ def should_notify(val, eq_time, min_magnitude):
         date_occured = parse_origin_date(eq_time)
         logger.debug(f"地震規模: {val}, 最小通知規模: {min_magnitude}, 發生時間: {date_occured}")
         
-        return (val >= min_magnitude and 
-                date_occured in [date.today(), date.today() - timedelta(days=1), date.today() + timedelta(days=1)])
+        if val < min_magnitude:
+            logger.info(f"地震規模 {val} 低於通知門檻 {min_magnitude}，跳過通知")
+            return False
+        
+        if date_occured not in [date.today(), date.today() - timedelta(days=1), date.today() + timedelta(days=1)]:
+            logger.info(f"地震發生日期 {date_occured} 不在通知時間範圍內（昨天、今天、明天），跳過通知")
+            return False
+        
+        return True
     except ValueError as e:
         logger.error(f"處理時間格式時發生錯誤：{str(e)}")
         return False
