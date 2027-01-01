@@ -1,6 +1,170 @@
-1) Here is a joke
-2) With 6 lines 45 words, it says:
-3) Teacher: How old is your father， Henry?
-4) Henry: He is 6 years old.
-5) Teacher: What? How is this possible?
-6) Henry: He became father only when I was born.
+臨終願望清單
+	學會和死亡和解，與其增加生命的長度，不如增加生命的厚度，成為今生最後的底氣。
+	
+生活願望2026
+	• 叔本華的終極活法
+	
+	透過叔本華的哲學視角，探討晚年真正「高級」的活法。這不是教你向外追逐，而是教你向內回歸。落實以下這 5 件事，你的晚年將不再是一場慌慌張張的逃離，而是一場從容自在的往生：
+	
+		1. ✅ 守住身體與日常秩序：
+		年輕時的身體是來用的，老年時的身體是來養的。
+		身心健康的基礎，來自於建立日常生活秩序，規律的日常節奏是你對抗失落感的避風港。
+		日常秩序：留下日誌而常反省，環境整齊而不失自然、保持清潔且舒適宜居
+		堅持走路：今天不常走，明天不好走
+		跑步折壽：天天勤走路，帶狗溜一溜
+		
+		2. ✅ 把獨處變成一種享受：
+		一個人並不等於孤獨，無父曰孤。無子曰獨。
+		不要為了逃避空虛而假裝合群。
+		只有在獨處時才能真正瞭解自己，在心裡為自己建一間溫暖而非空虛的房間，讓自己成為最可靠的伴。
+		
+		3. ✅ 收回對外界的期待：
+		不再需要對外在證明自己，
+		不再用別人的標準折磨自己，
+		不再向任何人證明你活得精彩。
+		
+		4. ✅ 斷捨離欲望和關係：
+		放下對多餘物質的慳貪，多出來的東西若還能用，儘早施捨給需要的人。
+		別讓這些東西在家中堆積如山，還讓後人來幫忙整理。
+		遠離消耗你的低質量社交關係，學會拒絕，勇敢說「不」。
+		
+		5. ✅ 把精神世界養厚：
+		求真、向善、審美讓心裡裝得下更大的精神世界。
+		用閱聽、思考、止觀來滋養內在，求真、向善。
+		藝術和自然是精神世界的另一種養份，對其審美是暫時擺脫自我意志衝動的途徑。
+		
+	
+	• 充足老菩薩公積金
+		1. ✅ 每月嘉祥資助$10,000。
+		2. ✅ 每月嘉雄資助$10,000。
+		
+	• 完善老菩薩長照
+		1. ✅ 每週五、六，央請大嫂下午五點到七點來幫忙整理廚房及處理垃圾。
+		2. ✅ 大嫂服務費週薪$800，由公積金支付。
+		3. ✅ 每星期一到四，因有便當送餐，家務較少，故不考慮提供幫忙。唯有垃圾處理，由嘉狄負責。
+		
+	• 完善家族族譜
+		1. ✅ MacRose 美國矽谷伺服器上線
+		2. ✅ TwRose 台灣高雄備份伺服器測試上線
+		3. ✅ FamilyTrees 上線 via ngrok Tunnel
+		4. ✅ FamilyTreesOPS 上線 via ngrok Tunnel
+		5. ✅ FamilyTreesAdmin 上線 via ngrok Tunnel
+		6. ✅ 渤海漚汪高氏族譜通訊期刊上線 via ngrok Tunnel
+		通訊期刊主頁分：焦點 (News)、講古 (Story)、好康 (Events)三個章節。
+		「焦點」章節為最新消息，
+		「講古」章節為故事分享，
+		「好康」章節為活動資訊。
+		另外除主頁外，通訊期刊還有三個分頁：常見問題、關於族譜、及家族投稿。
+		「常見問題」分頁為常見問題解答，
+		「關於族譜」分頁為族譜平台設計及開發介紹，
+		「家族投稿」分頁為家族成員投稿，一旦投稿通過審核，就會投稿之性質歸類在相應章節並刊登在通訊期刊主頁上。
+		7. 擴大高氏家族女成員
+		8. 傳承：交棒下去
+		
+旅行願望2026
+	
+	親近自然不只是旅行唯一目的，簡約生活何嘗不是，探索未知亦復如是。
+	另外訓練獨立與應變能力應對偶發事件，能夠隨處為家，安身立命。
+	Staying close to nature isn't the only purpose of travel; yet leading a simpler life is also a good one. And lastly, exploring the unknown is also a thrilling one. In addition, training in independence and adaptability to cope with unexpected events enables one to make a home anywhere and settle down anywhere.
+	
+	不要沿著既定的路徑前進，
+	而要走向沒有路的地方，並留下自己的足跡。
+	-- 拉爾夫‧沃爾多‧愛默生 (1803-1882)
+	
+	Do not go where the path may lead you, 
+	go instead where there is no path and leave a trail.
+	-- Ralph Waldo Emerson
+	
+	喜歡旅行的人得有房車才方便，不用安排旅館。車上可擴容裝備太陽能發電及上網系統，還有小冰箱可儲存食物，電磁爐或微波爐可煮熱食。最終能省下可觀的旅行成本。 開房車旅遊如今很方便，充電普及，房車輕巧。退休的人，買個房車到處旅行，例如 CyberTruck 訂閱 FSD 和 CyberLandr RV 也算是一個臨終願望之一吧。
+	
+	
+	
+	
+	其他旅行所需：
+		1. 需要一台小型洗衣機可洗衣服，或尋找自助洗衣店。
+		2. 旅途中提供飲食的餐廳或商店。
+		3. 水箱若需加水時，就需要有供水的地方。
+	
+	旅行者的存在，是在打卡點過程中認識慢活的感覺
+	
+	• 打卡點：美國西部
+		1. Yellow Stone 黃石國家公園, Idaho/Montana/Wyoming, 2025-5
+		2. Grand Teton 大提頓國家公園, UT, 2025-5
+		3. Canyonlands 峽谷地國家公園, UT, 2025-5
+		4. Arches 拱門國家公園, UT, 2025-5
+		5. Death Valley 國家公園, NV/CA, 2025-12
+		6. Sequoia 國家公園, CA (2026-5)
+		7. Kings Canyon 國家公園, CA (2026-5)
+		8. Yosemite 優勝美地國家公園, CA
+		9. Channel Islands 國家公園, CA (2026-6)
+		10. Muir Woods NM, CA
+		11. Cypress Tree Tunnel, CA
+		12. Cabrillo National Monument, CA
+		13. Joshua Trees 國家公園, CA
+		14. Zion 國家公園, UT
+		15. Bryce 國家公園, UT
+	
+		
+	• 打卡點：美國中部
+		01 Learn about Amish culture in 印第安那州 Shipshewana 鎮, IN
+		
+		
+		02 View 水月觀音 in Nelson-Atkins Musium, MI
+		
+		
+	
+	• 打卡點：美國東部
+		01 Historic tour in Gettysburg, PA
+		02 Learn about Amish culture in 蘭開斯特縣, PA
+		03 Join 華盛頓渡河重演活動, PA
+		04 櫻花季賞櫻, Tidal Basin, 華盛頓 DC
+
+	• 打卡點：日本桃花源
+	當陽光正好，穿透玻璃屋頂灑落在米白色石材地板和牆面上，藉由光影的巧妙折射，更能深刻感受這座建築的對稱與平衡之美。日本京都美秀美術館 (Miho) 美術館絕對是建築迷必訪的聖地！這裡完美體現了貝聿銘的幾何美學，與羅浮宮玻璃金字塔有異曲同工之妙。
+	
+	大家常說這裡不只是美術館，而是坐落在自然中的現代「桃花源」。整個入館過程充滿儀式感！
+	
+	穿過優雅弧線的隧道，合金板材鋪設的內壁折射出極具未來感的流動光影，讓人彷彿進入另一個時空。​雖然接待處有電動車接駁，但強烈建議徒步前往，才能有更完整的體驗。
+	
+	館內展廳分南北兩側，大約 90 分鐘可以參觀完畢。結束後，可以到 B1 咖啡廳享受下午茶，度過悠閒時光。
+	
+	• 打卡點：星際旅行到系外宜居行星
+		1. 比鄰星 b (Proxima Centauri b)：距離地球約 4.2 光年（目前已知最近的系外行星，繞半人馬座比鄰星運行）
+		比鄰星 b 是目前已知距離太陽系最近的太陽系外行星。
+		基本特徵
+			○ 距離地球：約 4.2 至 4.24 光年。
+			○ 所在位置：位於半人馬座，環繞紅矮星比鄰星運行。
+			○ 發現時間：2016年由歐洲南方天文台團隊發現。
+			○ 行星類型：屬於岩質行星，質量約為地球的 1.17 到 1.3 倍左右。
+			○ 適居帶：位於母恆星的適居帶內，理論上表面溫度有機會維持液態水存在。
+		2. 羅斯128 b (Ross 128 b)：距離地球約 11.0 光年（繞一顆相對安靜的紅矮星，被視為較佳候選）
+		3. 特拉普派-1 (TRAPPIST-1)：距離地球約 39.6 光年（擁有 7 颗類地行星，其中 3 颗位於適居帶）
+		4. 開普勒442b (Kepler-442b)：距離地球約 1,200 光年（位於適居帶，類地大小）
+	地球是文明的搖籠，但我們不可能一直都在搖籠裏。
+	是時候邁步向前，使人類成為多行星物種，
+	成就一個星際文明，自由翱翔並探索於群星之中。
+	Earth is the cradle of humanity, but you cannot stay in the cradle forever. 
+	It is time to go forth, become a multi-planetary species, 
+	starfaring civilization, be out there among the stars.
+	-- 伊隆．馬斯克 (1971-) 
+	
+	生活不能只是解決一個又一個悲慘的問題，
+	必須有一些能激勵人心的東西，讓你早上醒來，很高興能成為人類的一部份。
+	Life cannot be reduced to solving one miserable problem after another. 
+	There must be something inspiring that makes you wake up in the morning and be glad to be human.
+	-- Elon Musk
+
+今日提醒
+	堅持走路：今天不常走，明天走不動
+	跑步折壽：每天需走路：至少三十分
+	養生是「收」不是「耗」精氣神
+		1. 睡子午覺：晚上11點前必睡，養肝膽、藏陽氣
+		2. 金雞獨立：引血下行，降血壓、通經絡
+		3. 熱水泡腳：泡腳20分溫補腎陽
+		4. 腹式呼吸：氣歸丹田，按摩內臟、增加肺活量
+		5. 揉腹：順時鐘：推陳出新，打通中焦、改善睡眠；逆時鐘：減輕腹瀉
+		6. 梳頭搓耳：提神補腎
+		7. 吞津納玉：滋陰養液
+		8. 曬背：日灸補陽
+		9. 戒冷飲：護胃氣
+		10. 清心寡慾：自性清淨、正知內觀

@@ -1,40 +1,37 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>學 HTML</title>
+    <title>FamilyTrees Platform</title>
 </head>
 <body>
-    <h1>學 HTML</h1>
+    <h4>FamilyTrees Platform</h4>
+    <p>The "FamilyTrees Platform" is a service platform that provides a variety of services to help you build and manage multiple family trees. As your family grows, your family tree will become part of a legacy that will be passed down to future generations.</p>
 
-    <h2>How to insert a link?</h2>
-    <p>Ans: <code>&lt;a href="URL"&gt;link text&lt;/a&gt;</code>. E.g.</p>
-    <p>
-        透過<a href="https://youtu.be/ggnkFaVysoY?si=IMBd5ifV4po4lXKh" target="_blank">叔本華的哲學視角</a>，探討晚年真正「高級」的活法。
-    </p>
+    <h5>Platform Services</h5>
+    <p>This platform currently provides three web services:</p>
 
-    <h2>How to insert a picture?</h2>
-    <p>Ans: <code>&lt;img src="URL" alt="description"&gt;</code>. E.g.</p>
-    <div class="picture" style="text-align: center; margin: 20px 0;">
-        <img src="https://github.com/mkaoy2k/Images/blob/main/Cyberlandr.png?raw=true" style="display: block; margin-left: auto; margin-right: auto; max-width: 100%; height: auto;">
-        <p style="margin-top: 10px; font-style: italic; color: #666;">CyberLandr 透視圖</p>
-    </div>
+    <ol>
+        <li>
+            <h6>FamilyTrees</h6>
+            <p>The first service, named "FamilyTrees", is a web-based service that is part of the FamilyTrees Platform. It is designed for registered family members and administrators to manage front-end users and the back-end database. With this service:</p>
+            <ul>
+                <li>Registered members can view their family data and traverse their own family tree.</li>
+                <li>Family administrators can manage family members' information.</li>
+                <li>Platform administrators can manage all family trees.</li>
+            </ul>
+        </li>
 
-    <h2>How to insert a video clip?</h2>
-    <p>Ans: <code>&lt;iframe src="URL"&gt;&lt;/iframe&gt;</code>. E.g.</p>
-    <div class="video-container" style="text-align: center; margin: 20px 0;">
-        <iframe 
-            width="560" 
-            height="250" 
-            src="https://www.youtube.com/embed/DhXtgYUYiZk" 
-            title="父與女 - 動畫短片" 
-            frameborder="0" 
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-            allowfullscreen
-            style="max-width: auto; height: 70%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
-        </iframe>
-        <p style="margin-top: 10px; font-style: italic; color: #666;">《父與女》- 感人的動畫短片</p>
-    </div>
+        <li>
+            <h6>FamilyTreesOps</h6>
+            <p>The second service, named "FamilyTreesOps", is a public-facing web service for newsletters and subscriptions. It provides each family with a dedicated, public-facing newsletter-style webpage where family members can share news, stories, and events. Each family can host its own family web server instance on the Internet or create a tunnel through a private server from home. It also offers a subscription service, allowing family members to receive periodical newsletters via email.</p>
+        </li>
+
+        <li>
+            <h6>FamilyTrees Article Editor</h6>
+            <p>The third service, "FamilyTrees Article Editor", is a browser-based batch editor via which a platform admin or family admin can review, approve and edit one family's articles directly from Postgres DataBase.</p>
+        </li>
+    </ol>
 </body>
 </html>
